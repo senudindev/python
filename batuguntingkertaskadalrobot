@@ -1,0 +1,4 @@
+import random
+print("==================")  # Judul
+print("Batu Gunting Kertas Kadal Robot")
+print("==================")
