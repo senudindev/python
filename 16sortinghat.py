@@ -12,7 +12,7 @@ print("Q1) Apakah Anda lebih suka Subuh atau Senja?")
 print("  1) Subuh")
 print("  2) Senja")
 
-# Mengambil input dari pengguna dan mengubahnya menjadi tipe data integer (angka).
+# int(input adalah Mengambil input dari pengguna dan mengubahnya menjadi tipe data integer (angka).
 jawab = int(input("Masukan jawaban anda (1-2):  "))
 
 # Logika percabangan: Menambah poin ke asrama yang sesuai dengan pilihan.

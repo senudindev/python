@@ -24,6 +24,7 @@ else:
     print("Pilihan Tidak Valid")
     harga_per_jam = 0
     kendaraan = "Tidak Diketahui"
+    exit()
 
 # Mengambil input waktu (menggunakan float agar bisa menerima desimal/menit)
 jam_masuk = float(input("Jam masuk (contoh 08.00): "))
